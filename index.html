@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindCheck - Student Mental Health Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🧠 MindCheck</h1>
+            <p class="tagline">Your daily mental wellness companion</p>
+        </header>
+
+        <main>
+            <!-- Today's Check-In Section -->
+            <section class="check-in-section">
+                <h2>How are you feeling today?</h2>
+                <div class="mood-selector">
+                    <div class="mood-scale">
+                        <button class="mood-btn" data-mood="1">1</button>
+                        <button class="mood-btn" data-mood="2">2</button>
+                        <button class="mood-btn" data-mood="3">3</button>
+                        <button class="mood-btn" data-mood="4">4</button>
+                        <button class="mood-btn" data-mood="5">5</button>
+                        <button class="mood-btn" data-mood="6">6</button>
+                        <button class="mood-btn" data-mood="7">7</button>
+                        <button class="mood-btn" data-mood="8">8</button>
+                        <button class="mood-btn" data-mood="9">9</button>
+                        <button class="mood-btn" data-mood="10">10</button>
+                    </div>
+                    <div class="mood-labels">
+                        <span>Struggling</span>
+                        <span>Thriving</span>
+                    </div>
+                </div>
+
+                <div class="journal-section">
+                    <label for="journal">What's on your mind? (Optional)</label>
+                    <textarea id="journal" rows="4" placeholder="Write your thoughts here..."></textarea>
+                </div>
+
+                <button id="saveBtn" class="save-btn">Save Today's Check-In</button>
+            </section>
+
+            <!-- Mood History Section -->
+            <section class="history-section">
+                <h2>Your Mood Journey</h2>
+                <div id="moodHistory" class="mood-history"></div>
+                <div id="averageMood" class="average-mood"></div>
+            </section>
+
+            <!-- Resources Section -->
+            <section class="resources-section">
+                <h2>Need Support Right Now?</h2>
+                <div class="resources-grid">
+                    <div class="resource-card">
+                        <h3>🆘 Crisis Support</h3>
+                        <p><strong>Calgary Distress Centre:</strong> 403-266-4357</p>
+                        <p><strong>Kids Help Phone:</strong> 1-800-668-6868</p>
+                        <p>Text CONNECT to 686868</p>
+                    </div>
+                    <div class="resource-card">
+                        <h3>💬 Talk to Someone</h3>
+                        <p><strong>AccessMental Health:</strong> 1-844-493-8255</p>
+                        <p>Free 24/7 support for Albertans</p>
+                    </div>
+                    <div class="resource-card">
+                        <h3>🏫 Student Resources</h3>
+                        <p>School counselor availability</p>
+                        <p>Peer support groups</p>
+                        <p>Online counseling services</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Wellness Tips -->
+            <section class="tips-section">
+                <h2>Quick Wellness Tips</h2>
+                <div id="dailyTip" class="daily-tip"></div>
+                <button id="newTipBtn" class="new-tip-btn">Get Another Tip</button>
+            </section>
+        </main>
+
+        <footer>
+            <p>Built with ❤️ to support student mental wellness | Not a replacement for professional help</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
